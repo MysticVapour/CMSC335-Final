@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookBuddy - My Shelf</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1 class="logo">BookBuddy</h1>
+      <nav class="nav">
+        <a href="/" class="nav-link">Search</a>
+        <a href="/shelf" class="nav-link active">My Shelf</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="shelf-section">
+        <h2>My Shelf</h2>
+        <p class="muted">All the books you've saved.</p>
+
+        <div class="shelf-filters">
+          <label>
+            Filter by status
+            <select id="statusFilter">
+              <option value="">All</option>
+              <option value="Want to Read">Want to Read</option>
+              <option value="Reading">Reading</option>
+              <option value="Finished">Finished</option>
+            </select>
+          </label>
+        </div>
+
+        <div id="status" class="status muted"></div>
+        <div id="shelf" class="grid"></div>
+      </section>
+    </main>
+
+    <script src="/js/shelf.js"></script>
+  </body>
+</html>

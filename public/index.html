@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookBuddy - Search</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1 class="logo">BookBuddy</h1>
+      <nav class="nav">
+        <a href="/" class="nav-link active">Search</a>
+        <a href="/shelf" class="nav-link">My Shelf</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="search-section">
+        <h2>Discover your next read</h2>
+        <p class="muted">
+          Search millions of books powered by the Open Library API.
+        </p>
+        <form id="searchForm" class="search-form">
+          <input
+            type="text"
+            id="searchInput"
+            name="q"
+            placeholder="Search by title, author, or keyword..."
+            required
+            autocomplete="off"
+          />
+          <button type="submit" class="btn btn-primary">Search</button>
+        </form>
+      </section>
+
+      <section class="results-section">
+        <div id="status" class="status muted"></div>
+        <div id="results" class="grid"></div>
+      </section>
+    </main>
+
+    <div id="saveModal" class="modal hidden" aria-hidden="true">
+      <div class="modal-content">
+        <button class="modal-close" id="modalClose" aria-label="Close">
+          &times;
+        </button>
+        <h3>Save to your shelf</h3>
+        <div id="modalBookInfo" class="modal-book-info"></div>
+        <form id="saveForm" class="save-form">
+          <label>
+            Status
+            <select name="status" required>
+              <option value="Want to Read">Want to Read</option>
+              <option value="Reading">Reading</option>
+              <option value="Finished">Finished</option>
+            </select>
+          </label>
+          <label>
+            Rating (1-5, optional)
+            <input
+              type="number"
+              name="rating"
+              min="1"
+              max="5"
+              placeholder="e.g. 4"
+            />
+          </label>
+          <label>
+            Notes (optional)
+            <textarea
+              name="notes"
+              rows="3"
+              placeholder="Why do you want to read this?"
+            ></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Save Book</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="/js/search.js"></script>
+  </body>
+</html>
