@@ -6,13 +6,13 @@
 
 **App Description:** A book discovery + personal reading-shelf app. Users search the Open Library API for books, save favorites with a status (Want to Read / Reading / Finished), star rating, and notes, then view, edit, and delete entries from their shelf.
 
-**YouTube Video Link:** TODO_YOUTUBE_LINK
+**YouTube Video Link:** https://youtu.be/oTe57CB4tB4
 
 **APIs:** [Open Library Search API](https://openlibrary.org/dev/docs/api/search) and [Open Library Covers API](https://openlibrary.org/dev/docs/api/covers)
 
 **Contact Email:** adgoch11@umd.edu
 
-**Deployed App Link:** TODO_RENDER_LINK
+**Deployed App Link:** https://bookbuddy-gif1.onrender.com
 
 **AI Use:** 1. Claude (via Cursor)
 
